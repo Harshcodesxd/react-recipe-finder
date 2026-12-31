@@ -2,6 +2,8 @@
 
 A responsive recipe discovery web app built with React, Vite, Tailwind CSS, and React Router, powered by the [DummyJSON Recipes API](https://dummyjson.com/docs/recipes).
 
+![RecipeFinder Showcase](./recipefinder.jpg)
+
 ## Features
 
 - **Browse Recipes** — Paginated recipe grid displaying cuisine, difficulty, rating, and total prep + cook time.
